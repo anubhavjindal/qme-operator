@@ -1,7 +1,19 @@
-# qMeOperator
-qMeOperator is the Operator's side application for the qMe automated queueing system application.
+# qMe Operator
 
-qMe application can be found at the link below:
-https://github.com/anubhavjindal/qMe
+The operator-side companion app for the [qMe](https://github.com/anubhavjindal/qme) automated queueing system.
 
-qMe application won the Runner-up position at the Beacathon hackathon organised by Coding Ninjas.
+## Overview
+
+While qMe lets people join queues digitally via BLE beacons, qMe Operator is the side used by the venue/operator to manage those queues. qMe won the **Runner-up position at the Beacathon hackathon** organised by Coding Ninjas.
+
+## Tech stack
+
+Android (Java), Gradle.
+
+## Related
+
+- [qme](https://github.com/anubhavjindal/qme) — the user-facing queueing app
+
+---
+
+Built by [Anubhav Jindal](https://anubhavjindal.com). More projects at [anubhavjindal.com](https://anubhavjindal.com).
